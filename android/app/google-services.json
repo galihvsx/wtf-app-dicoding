@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "939509525463",
+    "project_id": "whatthefood-7a944",
+    "storage_bucket": "whatthefood-7a944.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:939509525463:android:1ea5546c9cfd454c8db992",
+        "android_client_info": {
+          "package_name": "com.gverse.whatthefood"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyATT6p3XJNTz9DZGnDuI2vBzQXtGze4B8g"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
